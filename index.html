@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8efe7">
+<title>LIFEVERSE｜四個獨立世界・暖日物語</title>
+<style>
+:root{--ink:#514640;--muted:#93847b;--cream:#fffaf5;--paper:#fffdfb;--peach:#e7ad9b;--rose:#f4d8d0;--sage:#a9bba0;--sage2:#e7eee2;--gold:#c99b59;--line:#eee2d9;--shadow:0 18px 50px #7c62521a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 8% 0%,#fbe5dc 0,transparent 28%),radial-gradient(circle at 95% 20%,#e8efe3 0,transparent 25%),#f8f3ed;color:var(--ink);font:15px/1.65 "PingFang TC","Microsoft JhengHei",system-ui,sans-serif}
+button{font:inherit;cursor:pointer}a{color:inherit}a.nav,a.open{font:inherit;text-decoration:none;cursor:pointer}.app{max-width:1440px;margin:auto;padding:22px 28px 34px}.top{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:22px}.brand{display:flex;align-items:center;gap:12px}.brand-mark{width:48px;height:48px;border-radius:17px;background:linear-gradient(145deg,#e9b6a5,#d68f7c);display:grid;place-items:center;color:white;font-size:25px;box-shadow:0 8px 20px #d68f7c44}.brand h1{font-size:22px;letter-spacing:.08em;margin:0}.brand small{display:block;color:var(--muted);font-size:11px;letter-spacing:.16em}.top-right{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:13px}.avatar{width:36px;height:36px;border-radius:50%;background:#e6eee0;display:grid;place-items:center;font-size:19px}
+.layout{display:grid;grid-template-columns:238px minmax(0,1fr);gap:20px;align-items:start}.sidebar{background:#fffdf9c9;border:1px solid var(--line);border-radius:24px;padding:15px;box-shadow:var(--shadow);position:sticky;top:16px}.nav-label{font-size:10px;letter-spacing:.18em;color:#aa9a90;padding:12px 10px 7px}.nav{width:100%;border:0;background:transparent;text-align:left;padding:11px 12px;border-radius:13px;color:#776960;display:flex;align-items:center;gap:11px;margin:2px 0;transition:.2s}.nav .ico{width:25px;text-align:center;font-size:18px}.nav:hover{background:#fbf0ea}.nav.active{background:linear-gradient(100deg,#f8e4dc,#f5eee5);color:#795b50;font-weight:800}.side-note{margin:18px 4px 4px;padding:13px;background:#f1f5ed;border-radius:16px;color:#75846e;font-size:12px}
+main{min-width:0}.welcome{background:linear-gradient(115deg,#f1d8cf,#f4e8dc 56%,#e7eee2);border-radius:25px;padding:25px 28px;position:relative;overflow:hidden;min-height:170px;box-shadow:var(--shadow)}.welcome:after{content:"☀";position:absolute;right:45px;top:-35px;font-size:170px;color:#fff9;transform:rotate(12deg)}.eyebrow{font-size:11px;letter-spacing:.2em;color:#96796d;font-weight:700}.welcome h2{font-size:27px;margin:7px 0 5px;position:relative;z-index:1}.welcome p{margin:0;color:#806e63;max-width:560px;position:relative;z-index:1}.welcome .pill{display:inline-block;margin-top:14px;background:#ffffff9c;border:1px solid #fff9;padding:5px 11px;border-radius:99px;font-size:11px;color:#806e63;position:relative;z-index:1}
+.section-head{display:flex;align-items:end;justify-content:space-between;margin:25px 2px 12px;gap:12px}.section-head h3{margin:0;font-size:17px}.section-head span{font-size:12px;color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.card{background:var(--paper);border:1px solid var(--line);border-radius:19px;padding:17px;box-shadow:0 8px 24px #765d4b0b;min-width:0}.feature{display:flex;gap:14px;align-items:center;min-height:116px}.feature-icon{width:58px;height:58px;border-radius:18px;display:grid;place-items:center;font-size:28px;flex:none;background:#f8e9e2}.feature:nth-child(2) .feature-icon{background:#edf2e8}.feature h4{margin:0 0 3px;font-size:15px}.feature p{margin:0;color:var(--muted);font-size:12px}.open{display:inline-block;margin-top:9px;border:0;background:#f5e6df;color:#805f52;padding:7px 12px;border-radius:10px;font-size:12px;font-weight:700}.open:hover{background:#efd4ca}.feature:nth-child(2) .open{background:#eaf0e4;color:#64765d}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.stat{background:#fffdfb;border:1px solid var(--line);border-radius:17px;padding:13px 15px}.stat small{display:block;color:var(--muted);font-size:11px}.stat strong{font-size:20px}.stat .sub{font-size:11px;color:#a3978d;margin-left:5px}.farm-card{grid-column:1/-1;background:linear-gradient(110deg,#f1f5ec,#fbfaf4);border:1px dashed #bdcbb5;display:flex;align-items:center;justify-content:space-between;gap:16px}.farm-card .feature-icon{background:#e4eddd}.farm-card .open{background:#e2ebdc;color:#64765d}.farm-status{font-size:11px;color:#8a9a80;background:#fff9;padding:5px 9px;border-radius:99px;white-space:nowrap}
+.placeholder{min-height:calc(100vh - 160px);border:1px solid var(--line);border-radius:24px;background:linear-gradient(180deg,#f2f6ee,#fffdf9 45%);display:grid;place-items:center;text-align:center;padding:30px;overflow:hidden}.placeholder-inner{max-width:620px}.farm-art{height:150px;display:flex;align-items:end;justify-content:center;gap:9px;font-size:54px;filter:saturate(.8);margin-bottom:20px}.placeholder h2{font-size:27px;margin:0 0 8px}.placeholder p{color:var(--muted);margin:0 auto 17px}.coming{display:inline-block;background:#e8efe2;color:#6e8065;border-radius:99px;padding:6px 13px;font-size:12px;font-weight:700}.back{border:1px solid var(--line);background:white;border-radius:12px;padding:9px 14px;color:#75665e;margin-top:18px}.footer{text-align:center;color:#aa9c92;font-size:11px;margin:20px 0 0}
+@media(max-width:850px){.app{padding:15px}.layout{grid-template-columns:1fr}.sidebar{position:static;display:flex;overflow:auto;gap:4px;padding:8px;border-radius:17px}.nav-label,.side-note{display:none}.nav{white-space:nowrap;width:auto;flex:none;padding:9px 11px}.nav .ico{width:auto}.cards{grid-template-columns:1fr}.farm-card{grid-column:auto}.welcome{padding:21px}.welcome:after{right:5px;font-size:125px}.stats{gap:7px}.stat{padding:10px}}
+@media(max-width:480px){.top-right .date{display:none}.brand h1{font-size:19px}.welcome h2{font-size:23px}.stats{grid-template-columns:1fr 1fr}.stat:last-child{grid-column:1/-1}.farm-card{align-items:flex-start;flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="top">
+ <div class="brand"><div class="brand-mark">☀</div><div><h1>LIFEVERSE</h1><small>暖日物語・我的生活宇宙</small></div></div>
+ <div class="top-right"><span class="date" id="today"></span><div class="avatar">🌷</div><span>我的小宇宙</span></div>
+</header>
+<div class="layout">
+ <aside class="sidebar">
+  <div class="nav-label">MY UNIVERSE</div>
+  <a class="nav active" href="index.html" aria-current="page"><span class="ico">⌂</span>生活總覽</a>
+  <div class="nav-label">LIFE & STORY</div>
+  <a class="nav" href="warm_story.html" target="_blank" rel="noopener noreferrer"><span class="ico">🏡</span>暖日物語</a>
+  <a class="nav" href="warm_story.html#games" target="_blank" rel="noopener noreferrer"><span class="ico">🎮</span>遊戲區</a>
+  <a class="nav" href="ancient.html" target="_blank" rel="noopener noreferrer"><span class="ico">🏮</span>古代人生</a>
+  <div class="nav-label">WORLD</div>
+  <a class="nav" href="farm.html" target="_blank" rel="noopener noreferrer"><span class="ico">🌱</span>農場世界</a>
+ </aside>
+ <main>
+  <section class="content-view active" id="view-dashboard">
+   <div class="welcome"><div class="eyebrow">WELCOME TO YOUR LITTLE UNIVERSE</div><h2>今天，也來創造一點美好吧。</h2><p>在這裡照顧寵物、整理生活、體驗古代人生。選擇世界後會在新分頁開啟，原本的生活總覽不會被替換。</p><span class="pill">✦ Your world, your story ✦</span></div>
+   <div class="section-head"><h3>你的生活宇宙</h3><span>四個獨立頁面，點擊在新分頁開啟</span></div>
+   <div class="cards">
+    <article class="card feature"><div class="feature-icon">🏡</div><div><h4>暖日物語</h4><p>寵物、家園、穿搭、散步與日常故事</p><a class="open" href="warm_story.html" target="_blank" rel="noopener noreferrer" aria-label="進入生活，在新分頁開啟">進入生活 →</a></div></article>
+    <article class="card feature"><div class="feature-icon">🏮</div><div><h4>古代人生</h4><p>家世、科舉、仕途、婚姻與家族傳承</p><a class="open" href="ancient.html" target="_blank" rel="noopener noreferrer" aria-label="進入古代，在新分頁開啟">進入古代 →</a></div></article>
+    <article class="card feature"><div class="feature-icon">🎮</div><div><h4>遊戲區</h4><p>花瓣接接樂、花園翻牌記憶賽與暖日時光獎勵</p><a class="open" href="warm_story.html#games" target="_blank" rel="noopener noreferrer" aria-label="進入遊戲，在新分頁開啟">進入遊戲 →</a></div></article>
+    <article class="card feature farm-card"><div class="feature-icon">🌿</div><div><h4>農場世界 <span class="farm-status">規劃中・保留空間</span></h4><p>未來將加入農場經營、種植、收成與世界探索。</p><a class="open" href="farm.html" target="_blank" rel="noopener noreferrer" aria-label="查看農場頁面，在新分頁開啟">查看農場頁面 →</a></div></article>
+   </div>
+   <div class="section-head"><h3>宇宙開發進度</h3><span>LIFEVERSE V1.17 · 四世界獨立分頁</span></div>
+   <div class="stats"><div class="stat"><small>已整合生活入口</small><strong>2</strong><span class="sub">個既有模組</span></div><div class="stat"><small>待開發世界</small><strong>1</strong><span class="sub">農場頁面</span></div><div class="stat"><small>核心方向</small><strong>∞</strong><span class="sub">持續擴充</span></div></div>
+   <div class="footer">LIFEVERSE · GROW YOUR WORLD, GROW YOURSELF</div>
+  </section>
+ </main>
+</div>
+</div>
+<script>
+const d = new Date();
+document.getElementById('today').textContent = `${d.getFullYear()}.${String(d.getMonth()+1).padStart(2,'0')}.${String(d.getDate()).padStart(2,'0')}`;
+</script>
+</body></html>
